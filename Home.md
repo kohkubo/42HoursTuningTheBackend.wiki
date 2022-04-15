@@ -18,4 +18,7 @@ https://github.com/kohkubo/42HoursTuningTheBackend/blob/main/local/readme.md
 ```
 # docker立ち上げ
 cd local && docker-compose -f docker-compose-local.yaml up
+
+# local dirでテスト
+bash localApiTestOnly.sh
 ```
