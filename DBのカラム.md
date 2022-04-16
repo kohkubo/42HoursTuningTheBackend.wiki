@@ -70,4 +70,13 @@ mysql> show columns from record_item_file;
 +--------------------------+-------------+------+-----+---------+----------------+
 5 rows in set (0.00 sec)
 
+mysql> show columns from file;
++---------+---------------+------+-----+---------+-------+
+| Field   | Type          | Null | Key | Default | Extra |
++---------+---------------+------+-----+---------+-------+
+| file_id | varchar(64)   | NO   | PRI | NULL    |       |
+| path    | varchar(1024) | NO   |     | NULL    |       |
+| name    | varchar(256)  | NO   |     | NULL    |       |
++---------+---------------+------+-----+---------+-------+
+3 rows in set (0.00 sec)
 ```
